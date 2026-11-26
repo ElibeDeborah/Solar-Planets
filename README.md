@@ -1,0 +1,1 @@
+For this project we’re going to build a solar system! Well, 3D model of one. I'm using the p5.js 3D functionality to build a small working solar system model, with planets that orbit a star, and moons that orbit the planets. 
